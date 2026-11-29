@@ -6,4 +6,5 @@
 | ------- |
 | [0176-second-highest-salary](https://github.com/Syed-Danish18/SQL/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/Syed-Danish18/SQL/tree/master/0177-nth-highest-salary) |
+| [0184-department-highest-salary](https://github.com/Syed-Danish18/SQL/tree/master/0184-department-highest-salary) |
 <!---LeetCode Topics End-->
